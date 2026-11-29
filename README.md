@@ -1,11 +1,17 @@
 <!-- <img align='left' src="https://i.imgur.com/ICVXzvW.png" width="230"> -->
-</br>
 
-<h3>नमस्ते 🙏🏻, I'm <a href="https://guptasamarth.netlify.app/" target-"_blank">Samarth Gupta!</a> </h3>
-<p>
+<!-- <h3>नमस्ते 🙏🏻, I'm <a href="https://guptasamarth.netlify.app/" target-"_blank">Samarth Gupta!</a> </h3> -->
 
 <!-- <span>:computer: Senior Software Engineer @ <em><a href="https://www.paytm.com/">PayTM</a></em></span> -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=10&pause=1000&color=FFFFFF&vCenter=true&width=435&height=16&repeat=false&lines=Senior+Software+Engineer+%40+Target)](https://git.io/typing-svg)
+
+<p>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&duration=1000&color=FFFFFF&vCenter=true&multiline=true&repeat=false&width=435&height=55&lines=Hey+there+%E2%9C%8B%F0%9F%8F%BC;I'm+Samarth+Gupta!)](https://git.io/typing-svg)
+</br>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&pause=1000&color=FFFFFF&vCenter=true&width=435&height=20&repeat=false&lines=Senior+Software+Engineer+%40+Target)](https://git.io/typing-svg)
+</br>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=10&pause=1000&color=FFFFFF&vCenter=true&width=435&height=16&repeat=false&lines=Reach+me+out+below+%F0%9F%91%87%F0%9F%8F%BC)](https://git.io/typing-svg)
+
 </p>
 <!-- 
 [![Twitter: livesamarthgupta](https://img.shields.io/twitter/follow/livesamarth?style=social&label=follow)](https://twitter.com/d_sarcastic_one)   [![Linkedin: livesamarthgupta](https://img.shields.io/badge/-follow-blue?style=flat-round&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/livesamarthgupta/)](https://www.linkedin.com/in/livesamarthgupta/)      [![GitHub livesamarthgupta](https://img.shields.io/github/followers/livesamarthgupta?label=follow&style=social)](https://github.com/livesamarthgupta) -->
