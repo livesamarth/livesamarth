@@ -6,20 +6,20 @@
 
 <p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&duration=1000&color=FFFFFF&vCenter=true&multiline=true&repeat=false&width=435&height=55&lines=Hey+there+%E2%9C%8B%F0%9F%8F%BC;I'm+Samarth+Gupta!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&duration=1000&color=FFFFFF&vCenter=true&multiline=true&repeat=false&width=435&height=55&lines=Hey+there+%E2%9C%8B%F0%9F%8F%BC;I'm+Samarth+Gupta!)]([https://git.io/typing-svg](https://www.samarthgupta.me))
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&pause=1000&color=FFFFFF&vCenter=true&width=435&height=20&repeat=false&lines=Senior+Software+Engineer+%40+Target)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&pause=1000&color=FFFFFF&vCenter=true&width=435&height=20&repeat=false&lines=Senior+Software+Engineer+%40+Target)]([https://git.io/typing-svg](https://www.samarthgupta.me))
 </br>
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=10&pause=1000&color=FFFFFF&vCenter=true&width=435&height=16&repeat=false&lines=Reach+me+out+below+%F0%9F%91%87%F0%9F%8F%BC)](https://git.io/typing-svg)
-
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=10&pause=1000&color=FFFFFF&vCenter=true&width=435&height=16&repeat=false&lines=Reach+me+out+below+%F0%9F%91%87%F0%9F%8F%BC)]([https://git.io/typing-svg](https://www.samarthgupta.me))
+</br>
+[![Linkedin Badge](https://img.shields.io/badge/-samarthgupta.me-yellow?style=flat-square&logo=googlechrome&logoColor=white&link=https://www.samarthgupta.me)](https://www.samarthgupta.me)
+[![Gmail Badge](https://img.shields.io/badge/-livesamarthgupta@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:livesamarthgupta@gmail.com)](mailto:livesamarthgupta@gmail.com)
+[![Twitter Badge](https://img.shields.io/badge/-livesamarth-blue?style=flat-square&logo=X&logoColor=white&link=https://twitter.com/livesamarth)](https://twitter.com/livesamarth)
 </p>
 <!-- 
 [![Twitter: livesamarthgupta](https://img.shields.io/twitter/follow/livesamarth?style=social&label=follow)](https://twitter.com/d_sarcastic_one)   [![Linkedin: livesamarthgupta](https://img.shields.io/badge/-follow-blue?style=flat-round&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/livesamarthgupta/)](https://www.linkedin.com/in/livesamarthgupta/)      [![GitHub livesamarthgupta](https://img.shields.io/github/followers/livesamarthgupta?label=follow&style=social)](https://github.com/livesamarthgupta) -->
 
 
-[![Linkedin Badge](https://img.shields.io/badge/-livesamarthgupta-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/livesamarthgupta/)](https://www.linkedin.com/in/livesamarthgupta/)
-[![Gmail Badge](https://img.shields.io/badge/-livesamarthgupta-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:livesamarthgupta@gmail.com)](mailto:livesamarthgupta@gmail.com)
-[![Twitter Badge](https://img.shields.io/badge/-livesamarthgupta-blue?style=flat-square&logo=X&logoColor=white&link=https://twitter.com/livesamarth)](https://twitter.com/livesamarth)
 
 <!-- [![Samarth's github activity graph](https://activity-graph.herokuapp.com/graph?username=livesamarthgupta&theme=xcode)](https://guptasamarth.netlify.app) -->
 <!-- 
