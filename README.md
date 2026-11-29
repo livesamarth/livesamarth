@@ -7,7 +7,7 @@
 <p>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&duration=1000&color=FFFFFF&vCenter=true&multiline=true&repeat=false&width=435&height=55&lines=Hey+there+%E2%9C%8B%F0%9F%8F%BC;I'm+Samarth+Gupta!)](https://git.io/typing-svg)
-</br>
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&pause=1000&color=FFFFFF&vCenter=true&width=435&height=20&repeat=false&lines=Senior+Software+Engineer+%40+Target)](https://git.io/typing-svg)
 </br>
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=10&pause=1000&color=FFFFFF&vCenter=true&width=435&height=16&repeat=false&lines=Reach+me+out+below+%F0%9F%91%87%F0%9F%8F%BC)](https://git.io/typing-svg)
